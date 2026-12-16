@@ -3,7 +3,7 @@
 A pixel-faithful implementation of the **login** and **booking** flows from the assignment's Figma file. It's a
 front-end prototype: every screen, state and edge case in the design works, backed by an in-browser mock API.
 
-**Live demo:** _add the deployed URL here_
+**Live demo:** https://creators-app-theta.vercel.app
 
 ## Try it
 
